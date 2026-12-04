@@ -1,5 +1,4 @@
 import React, { useState } from 'react'
-import "./Counter.css"
 const Counter = () => {
   let [count, setcount] = useState(0);
   return (
