@@ -5,9 +5,9 @@ import { MyContext } from '../Context/Context'
 const Parent = () => {
     let {setToggle} = useContext(MyContext)
   return (
-   <div className='bg-blue-900 flex flex-col justify-center items-center gap-10 p-10 rounded w-fit'>
+   <div className='bg-blue-900 flex flex-col justify-center items-center gap-10 p-2 rounded w-fit'>
          <h1 className='text-white text-2xl'>This is Parent Component</h1>
-         <div className='flex items-center justify-between gap-5'>
+         <div className='flex flex-col lg:flex-row items-center justify-between gap-5'>
            <First/>
            <Second/>
          </div>
