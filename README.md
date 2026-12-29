@@ -41,3 +41,5 @@ More concepts and projects will be added as I progress.
 ---
 
 **Learning step by step. Building something every day!** 
+npm create vite@latest
+npm run dev
